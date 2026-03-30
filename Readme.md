@@ -17,6 +17,10 @@ Welcome to the Twitter MCP (Multi-Channel Platform) Server! This application hel
 
 ![Twitter MCP Server](image.png)
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kunallunia-twitter-mcp).
+
 ## Getting Started
 
 ### Prerequisites
